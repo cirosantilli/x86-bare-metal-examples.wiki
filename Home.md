@@ -5,6 +5,8 @@ Linkbacks:
     - https://twitter.com/r3l0z/status/929805118857412608 (1K) which got retweeted by:
         - https://twitter.com/thegrugq (70k)
         - https://twitter.com/engur (2k)
+    - http://xuanwulab.github.io/cn/secnews/2017/11/15/ 
+ https://github.com/XuanwuLab/XuanwuLab.github.io/blob/04c9e7ebf51466814c63b85af850a5fbb6fec770/cn/secnews/2017/11/15/index.html#L466
     - http://webmail.stx.rr.com/do/redirect Email of: https://en.wikipedia.org/wiki/Charter_Communications after a few redirects of their acquisition mess. TODO why STX and why RR.
 - 2017-10: https://github.com/sdiehl starred this repo with 1.3k followes at the time
 - 2017-07 https://www.vivaolinux.com.br/topico/C-C++/Funcao-time-e-sleep-nativamente
