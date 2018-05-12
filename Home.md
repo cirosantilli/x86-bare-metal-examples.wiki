@@ -1,5 +1,6 @@
 Linkbacks:
 
+- 2018-05-01: https://twitter.com/sksat_tty/status/991319701354463232
 - 2017-11-12:
     - http://bobao.360.cn/learning/detail/4691.html TODO what is this? A curate blog of this shady freeware antivirus company: https://en.wikipedia.org/wiki/Qihoo_360 https://en.wikipedia.org/wiki/Qihoo_360
     - https://twitter.com/r3l0z/status/929805118857412608 (1K) which got retweeted by:
