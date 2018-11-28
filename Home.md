@@ -1,5 +1,6 @@
 Linkbacks:
 
+- 2018-11: https://web.archive.org/web/20181126123625/https://news.ycombinator.com peak of 350 unique visitors
 - 2018-08: http://josuah.net/links.html
 - 2018-05: https://www.linux.org.ru/forum/development/14238056 to https://github.com/cirosantilli/x86-bare-metal-examples/blob/9a24f92f36a45abb3f8c37aafc0c3ee9b15563ab/in_rtc.S
 - 2018-05: turkish government research institute emails https://webmail.tubitak.gov.tr/zimbra
