@@ -4,6 +4,7 @@ Linkbacks:
   - https://www.reddit.com/r/programming/comments/b2v35x/x86_bare_metal_examples/
   - https://twitter.com/Dinosn/status/1107954956152332288 Nicolas Krassas 24k followers https://t.co/F0IgiJW23D
   - https://twitter.com/tlberglund/status/1107988999019397121 Tim Berglund 7k followers https://t.co/vgbUxAEC7F
+  - https://twitter.com/natbro/status/1108249606649872384 Nat Brown https://twitter.com/kenpex/status/1108247288504172545
 
             /2rJXmyoLpQ	107	78
             /J2Vk8PimdI	47	28
