@@ -2,6 +2,17 @@ Linkbacks:
 
 - 2019-03-19: https://news.ycombinator.com/item?id=19428700 | http://web.archive.org/web/20190319102523/https://news.ycombinator.com + 1.5k stars in the day, 13k unique visitors
   - https://www.reddit.com/r/programming/comments/b2v35x/x86_bare_metal_examples/
+  - https://twitter.com/Dinosn/status/1107954956152332288 Nicolas Krassas 24k followers https://t.co/F0IgiJW23D
+  - https://twitter.com/tlberglund/status/1107988999019397121 Tim Berglund 7k followers https://t.co/vgbUxAEC7F
+
+            /2rJXmyoLpQ	107	78
+            /J2Vk8PimdI	47	28
+            /VfdjB8Ibjh	46	34
+            /gjvcPssFQu	12	9
+            /yhiQdaQQQf	11	9
+            /mHUyaHpqtG	7	4
+            /Yr4jgs7zhY	6	2
+
 - 2019-02-26: http://bumble.sourceforge.net/books/osdev/osdev-book.txt.x.html
 - 2018-11: https://web.archive.org/web/20181126123625/https://news.ycombinator.com peak of 350 unique visitors
   - 2018-11 Chinese translation of x86-paging: https://codeday.me/bug/20170920/74679.html | http://web.archive.org/web/20181201094014/https://codeday.me/bug/20170920/74679.html
