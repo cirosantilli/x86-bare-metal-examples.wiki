@@ -1,6 +1,6 @@
 Linkbacks:
 
-- 2019-03-19: https://news.ycombinator.com/item?id=19428700 | http://web.archive.org/web/20190319102523/https://news.ycombinator.com + 1k stars in the day, 12k visitors
+- 2019-03-19: https://news.ycombinator.com/item?id=19428700 | http://web.archive.org/web/20190319102523/https://news.ycombinator.com + 1.5k stars in the day, 13k unique visitors
   - https://www.reddit.com/r/programming/comments/b2v35x/x86_bare_metal_examples/
 - 2019-02-26: http://bumble.sourceforge.net/books/osdev/osdev-book.txt.x.html
 - 2018-11: https://web.archive.org/web/20181126123625/https://news.ycombinator.com peak of 350 unique visitors
