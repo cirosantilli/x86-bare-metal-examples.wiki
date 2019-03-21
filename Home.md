@@ -17,6 +17,8 @@ Linkbacks:
             /mHUyaHpqtG	7	4
             /Yr4jgs7zhY	6	2
 
+  https://news.ycombinator.com/item?id=19449765 other people saw the light of asciidoc
+
 - 2019-02-26: http://bumble.sourceforge.net/books/osdev/osdev-book.txt.x.html
 - 2018-11: https://web.archive.org/web/20181126123625/https://news.ycombinator.com peak of 350 unique visitors
   - 2018-11 Chinese translation of x86-paging: https://codeday.me/bug/20170920/74679.html | http://web.archive.org/web/20181201094014/https://codeday.me/bug/20170920/74679.html
