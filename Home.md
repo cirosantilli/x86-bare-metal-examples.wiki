@@ -1,5 +1,6 @@
 Linkbacks:
 
+- 2019-03-31: https://zhuanlan.zhihu.com/p/60987105 http://archive.is/Ed600
 - 2019-03-19: https://news.ycombinator.com/item?id=19428700 | http://web.archive.org/web/20190319102523/https://news.ycombinator.com + 1.5k stars in the day, 13k unique visitors
   - https://www.reddit.com/r/programming/comments/b2v35x/x86_bare_metal_examples/
   - https://twitter.com/Dinosn/status/1107954956152332288 Nicolas Krassas 24k followers https://t.co/F0IgiJW23D
