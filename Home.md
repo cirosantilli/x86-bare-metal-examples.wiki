@@ -1,5 +1,9 @@
 Linkbacks:
 
+- 2019-06-24:
+  - https://stackoverflow.com/questions/56721890/setting-up-a-bare-metal-x86-ada-toolchain/56744595#56744595
+  - https://news.ycombinator.com/item?id=20252926
+  - https://m99.io/pocket-list.html
 - 2019-06-16: https://medium.com/hpcdlab/5-links-about-performance-4-4a23e5bd71e7
 - 2019-03-31: https://zhuanlan.zhihu.com/p/60987105 http://archive.is/Ed600
 - 2019-03-19: https://news.ycombinator.com/item?id=19428700 | http://web.archive.org/web/20190319102523/https://news.ycombinator.com + 1.5k stars in the day, 13k unique visitors
