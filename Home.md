@@ -1,5 +1,6 @@
 Linkbacks:
 
+- 2019-11: https://neilklingensmith.com/teaching/loyola/cs310-s2020/ NEIL KLINGENSMITH CS 310 Introduction to Operating Systems Loyola University Chicago Spring 2020
 - 2019-06-24:
   - https://stackoverflow.com/questions/56721890/setting-up-a-bare-metal-x86-ada-toolchain/56744595#56744595
   - https://news.ycombinator.com/item?id=20252926 "Ask HN: Resources for getting started with bare-metal coding?" then pointed in comments
