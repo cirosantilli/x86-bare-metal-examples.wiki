@@ -26,6 +26,7 @@ Linkbacks:
   - https://news.ycombinator.com/item?id=19449765 other people saw the light of asciidoc
   - 2019-03 http://archive.is/ewxqb 如何看待Github Trending上Ciro Santilli的众多开源项目？ https://www.zhihu.com/question/316700162
 - 2019-02-26: http://bumble.sourceforge.net/books/osdev/osdev-book.txt.x.html
+- 2018-12-04: https://t.co/iqERVxCuqi from self to c_hello_world
 - 2018-11: https://web.archive.org/web/20181126123625/https://news.ycombinator.com peak of 350 unique visitors
   - 2018-11 Chinese translation of x86-paging: https://codeday.me/bug/20170920/74679.html | http://web.archive.org/web/20181201094014/https://codeday.me/bug/20170920/74679.html
   - Ukranian hackerspace group 53 likes: http://web.archive.org/web/20181212134433/https://www.facebook.com/lampa.kpi/posts/2163077880617755?__xts__[0]=68.ARAlknujdQ3oa0TX6UjqgPY-7UH_iyzVNZozxSQ8K4DrOlF5oQPM-cyHXvGkAIwNBPnqtUSfhIpSXw7MFIUXglZa20b_NqbEatQPCegyYfWkx6Se0z3FgEfemOr031QF4CtOYJ4MVs6rLoPjhTT1b9iQ4xmX8WBZoszILK0vhmFwLLuQiqTQ53ug6A2UVOkax0ep_d_Ucavwh4X8iXe9jv5t4KLSkGBsvB1HPXdUWgMnAVTYzPmIfg6WP2Gj_Oyk0e1PtfVba7E_KEXDc6LLowy7CNW_wht3ox1G7tKR9s58Him4WdonpYWj-ISBz7lPtcgGDFnCNEVxO6UxCjZyNt7VlqrH&__tn__=-R
