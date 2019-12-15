@@ -1,5 +1,6 @@
 Linkbacks:
 
+- 2019-12: https://github.com/alphaSeclab/awesome-reverse-engineering/tree/1243a5613d5455ec1150631fb09a48b213791ac8
 - 2019-11: https://neilklingensmith.com/teaching/loyola/cs310-s2020/ NEIL KLINGENSMITH CS 310 Introduction to Operating Systems Loyola University Chicago Spring 2020
 - 2019-06-24:
   - https://stackoverflow.com/questions/56721890/setting-up-a-bare-metal-x86-ada-toolchain/56744595#56744595
