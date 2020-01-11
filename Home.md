@@ -26,7 +26,9 @@ Linkbacks:
             /Yr4jgs7zhY	6	2
 
   - https://news.ycombinator.com/item?id=19449765 other people saw the light of asciidoc
-  - 2019-03 http://archive.is/ewxqb 如何看待Github Trending上Ciro Santilli的众多开源项目？ https://www.zhihu.com/question/316700162
+  - 2019-03 http://archive.is/ewxqb 如何看待Github Trending上Ciro Santilli的众多开源项目？ 
+https://www.zhihu.com/question/316700162
+  - https://www.richinfante.com/reading-list
 - 2019-02-26: http://bumble.sourceforge.net/books/osdev/osdev-book.txt.x.html
 - 2018-12-04: https://t.co/iqERVxCuqi from self to c_hello_world
 - 2018-11: https://web.archive.org/web/20181126123625/https://news.ycombinator.com peak of 350 unique visitors
