@@ -4,6 +4,7 @@ Linkbacks:
 - 2020-02: to x86-paging: http://pms-confluence.lab.nbgi.jp:8082/confluence/display/~k3-matsumura/Low+Level NBGI appears to be Namco: https://en.wikipedia.org/wiki/Bandai_Namco_Entertainment previously known ad Namco Bandai Games Inc. and maybe Matsymura is: https://www.linkedin.com/in/keisuke-matsumura-b7669153/ the `3` in `k3` presumably being how they differentiate between username clashes. PMS is likely Project Management Software.
 - 2019-12: https://github.com/alphaSeclab/awesome-reverse-engineering/tree/1243a5613d5455ec1150631fb09a48b213791ac8
 - 2019-11: https://neilklingensmith.com/teaching/loyola/cs310-s2020/ NEIL KLINGENSMITH CS 310 Introduction to Operating Systems Loyola University Chicago Spring 2020
+- 2019-09-02: https://vk.com/wall-174693109_72
 - 2019-06-24:
   - https://stackoverflow.com/questions/56721890/setting-up-a-bare-metal-x86-ada-toolchain/56744595#56744595
   - https://news.ycombinator.com/item?id=20252926 "Ask HN: Resources for getting started with bare-metal coding?" then pointed in comments
