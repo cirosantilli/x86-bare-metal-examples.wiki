@@ -1,5 +1,7 @@
 Linkbacks:
 
+- 2020-05 https://gitlab.unc.edu.ar closed instance from https://en.wikipedia.org/wiki/National_University_of_Córdoba
+- 2020-05-02 http://liujunming.top/2020/05/02/x86-bare-metal-examples-Project/
 - 2020-02: to elf hello world: https://rc.byu.edu/wiki/index.php Office of Research Computing by https://en.wikipedia.org/wiki/Brigham_Young_University
 - 2020-02: to x86-paging: http://pms-confluence.lab.nbgi.jp:8082/confluence/display/~k3-matsumura/Low+Level NBGI appears to be Namco: https://en.wikipedia.org/wiki/Bandai_Namco_Entertainment previously known ad Namco Bandai Games Inc. and maybe Matsymura is: https://www.linkedin.com/in/keisuke-matsumura-b7669153/ the `3` in `k3` presumably being how they differentiate between username clashes. PMS is likely Project Management Software.
 - 2019-12: https://github.com/alphaSeclab/awesome-reverse-engineering/tree/1243a5613d5455ec1150631fb09a48b213791ac8
