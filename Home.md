@@ -15,6 +15,7 @@ Linkbacks:
   - https://news.ycombinator.com/item?id=20252926 "Ask HN: Resources for getting started with bare-metal coding?" then pointed in comments
   - https://m99.io/pocket-list.html
 - 2019-06-16: https://medium.com/hpcdlab/5-links-about-performance-4-4a23e5bd71e7
+- 2019-06-16: https://blog.csdn.net/With__Sunshine/article/details/92382462 With__Sunshine's link collection
 - 2019-03-31: https://zhuanlan.zhihu.com/p/60987105 http://archive.is/Ed600
 - 2019-03-19: https://news.ycombinator.com/item?id=19428700 | http://web.archive.org/web/20190319102523/https://news.ycombinator.com + 1.5k stars in the day, 13k unique visitors
   - https://www.reddit.com/r/programming/comments/b2v35x/x86_bare_metal_examples/
