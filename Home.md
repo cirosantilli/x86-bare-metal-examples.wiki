@@ -1,6 +1,6 @@
 Linkbacks:
 
-- 2020-06-25 http://rsdn.org/forum/asm/7762748.flat
+- 2020-06-25 http://rsdn.org/forum/asm/7762748.flat Russians.
 - 2020-05-21 https://web.fe.up.pt/~pfs/aulas/so2020/ Operating systems course by Pedro Alexandre Guimarães Lobo Ferreira do Souto from University of Porto in Portugal. Sistemas Operativos! :-)
 - 2020-05-05 http://w2.bale.ai closed wiki of an Iran banking company. Erm, but why?
 - 2020-05-04 the inventor of freaking UDP https://github.com/dpreed https://en.wikipedia.org/wiki/David_P._Reed starred this repo
