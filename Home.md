@@ -1,6 +1,6 @@
 Linkbacks:
 
-- 2020-09-12 https://culearn.carleton.ca/moodle/course/view.php Closed Moodles, newbs.
+- 2020-09-12 https://culearn.carleton.ca/moodle/course/view.php Closed university courses, newbs.
 - 2020-06-25 http://rsdn.org/forum/asm/7762748.flat Russians.
 - 2020-05-21 https://web.fe.up.pt/~pfs/aulas/so2020/ Operating systems course by Pedro Alexandre Guimarães Lobo Ferreira do Souto from University of Porto in Portugal. Sistemas Operativos! :-)
 - 2020-05-05 http://w2.bale.ai closed wiki of an Iran banking company. Erm, but why?
