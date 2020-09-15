@@ -1,6 +1,6 @@
 Linkbacks:
 
-- 2020-09-14 https://fb.workplace.com/chat/t/1729069117220227 to /x86-paging Presumably the Facebook domain of their Slack clone: https://en.wikipedia.org/wiki/Workplace_by_Facebook they must be the only company using it anyways, maybe those are the server maintainers talking :-)
+- 2020-09-14 https://fb.workplace.com/chat/t/1729069117220227 to /x86-paging Presumably the Facebook domain of their Slack clone: https://en.wikipedia.org/wiki/Workplace_by_Facebook they must be the only company using it anyways. Maybe those are the server maintainers talking :-) On same day, also a link from https://l.workplace.com. Gotta love the inconsistent path hiding.
 - 2020-09-12 https://culearn.carleton.ca/moodle/course/view.php Closed university courses, newbs.
 - 2020-06-25 http://rsdn.org/forum/asm/7762748.flat Russians.
 - 2020-05-21 https://web.fe.up.pt/~pfs/aulas/so2020/ Operating systems course by Pedro Alexandre Guimarães Lobo Ferreira do Souto from University of Porto in Portugal. Sistemas Operativos! :-)
