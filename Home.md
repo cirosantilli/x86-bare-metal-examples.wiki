@@ -1,6 +1,7 @@
 Linkbacks:
 
 - 2020-10-15 https://forum.hardware.fr/hfr/Hardware/Processeur/executer-code-8250u-sujet_1050736_1.htm#t10851597 "Exécuter du code sans OS sur un i5-8250U" (How to run code without an OS on an i5-8250U)
+- 2020-10-14 https://twitter.com/DrEdwardHyde/status/1316281201720778753
 - 2020-09-14 https://fb.workplace.com/chat/t/1729069117220227 to /x86-paging Presumably the Facebook domain of their Slack clone: https://en.wikipedia.org/wiki/Workplace_by_Facebook they must be the only company using it anyways. Maybe those are the server maintainers talking :-) On same day, also a link from https://l.workplace.com. Gotta love the inconsistent path hiding.
 - 2020-09-12 https://culearn.carleton.ca/moodle/course/view.php Closed university courses, newbs.
 - 2020-06-25 http://rsdn.org/forum/asm/7762748.flat Russians.
