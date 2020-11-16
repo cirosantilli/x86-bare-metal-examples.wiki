@@ -16,6 +16,7 @@ Linkbacks:
 - 2019-12: https://github.com/alphaSeclab/awesome-reverse-engineering/tree/1243a5613d5455ec1150631fb09a48b213791ac8
 - 2019-11: https://neilklingensmith.com/teaching/loyola/cs310-s2020/ NEIL KLINGENSMITH CS 310 Introduction to Operating Systems Loyola University Chicago Spring 2020
 - 2019-09-02: https://vk.com/wall-174693109_72
+- 2019-07-12 https://www.owalle.com/2019/07/12/study-x86-using-qemu/
 - 2019-06-24:
   - https://stackoverflow.com/questions/56721890/setting-up-a-bare-metal-x86-ada-toolchain/56744595#56744595
   - https://news.ycombinator.com/item?id=20252926 "Ask HN: Resources for getting started with bare-metal coding?" then pointed in comments
