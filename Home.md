@@ -1,5 +1,6 @@
 Linkbacks:
 
+- 2021-03-06 https://www.wykop.pl/wpis/55957841/znacie-jakis-tutek-stronke-repo-z-jakims-mozliwie-/ "Do you know any tutek / page / repo with a possibly simple operating system for educational purposes?" in Polish
 - 2021-01-29 https://www.ddosi.com/tbosk Chinese hacking website: "x86裸机示例-数十种最小的操作系统，用于学习x86系统编程。" is a direct translation of this website's summary
 - 2021-01-19 https://news.ycombinator.com/item?id=25833100 failed to gain traction
 - 2020-12-16 https://twitter.com/junaidrahim31/status/1339195133548486656 the kernel is The Matrix
