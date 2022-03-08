@@ -1,5 +1,6 @@
 Linkbacks:
 
+- 2022 https://low-level.readthedocs.io/en/latest/
 - 2021 https://2wisebit.wordpress.com/resources/bootloader/
 - 2021-08-02 https://lampa.kpi.ua/
 - 2020-03 https://github.com/tanjiti/sec_profile/blob/ceabd6e9a35dfda775328a5233fbc6dd4c270cfb/README_20.md crawler of Chinese computer security websites secwiki and xuanwu.github.io/sec.today that stores usernames mentioned in those articles
