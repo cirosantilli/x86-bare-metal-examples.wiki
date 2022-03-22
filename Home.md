@@ -1,5 +1,6 @@
 Linkbacks:
 
+- 2022-03 https://de-engineer.github.io/Understanding-Virtual-Memory-Paging-and-other-memory-related-concepts/
 - 2022 https://low-level.readthedocs.io/en/latest/
 - 2021 https://2wisebit.wordpress.com/resources/bootloader/
 - 2021-08-02 https://lampa.kpi.ua/
