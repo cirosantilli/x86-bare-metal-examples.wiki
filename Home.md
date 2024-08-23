@@ -1,5 +1,6 @@
 Linkbacks:
 
+- 2024-08-21 https://boards.4chan.org/g/thread/101996897 honor.
 - 2022-03 http://wiki.purestorage.com/ to https://cirosantilli.com/x86-paging Internal wiki of: https://en.wikipedia.org/wiki/Pure_Storage
 - 2022-03 https://de-engineer.github.io/Understanding-Virtual-Memory-Paging-and-other-memory-related-concepts/
 - 2022 https://low-level.readthedocs.io/en/latest/
